@@ -1,0 +1,251 @@
+\documentclass[12pt,a4paper]{article}
+
+% =================================================
+% ENGINE & FONT (EXACT WORD MATCH)
+% =================================================
+\usepackage{fontspec}
+\setmainfont{Times New Roman}
+
+% =================================================
+% PAGE LAYOUT (WORD-LIKE)
+% =================================================
+\usepackage[
+a4paper,
+margin=1in,
+bottom=1.1in,
+footskip=0.6in
+]{geometry}
+
+% =================================================
+% PACKAGES
+% =================================================
+\usepackage{graphicx}
+\usepackage{setspace}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\usepackage{amsmath}
+\usepackage{enumitem}
+\usepackage{ragged2e}
+\usepackage{lastpage}
+
+% =================================================
+% TEXT BEHAVIOR (MATCH PDF)
+% =================================================
+\onehalfspacing
+\RaggedRight
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+
+% =================================================
+% HEADER & FOOTER (EXACT STYLE)
+% =================================================
+\pagestyle{fancy}
+\fancyhf{}
+
+\fancyfoot[C]{%
+Brian Oloo \quad Joseph Marindi \quad Ian Njoroge\\
+( University of Nairobi \quad Master of Science in Public Health Data Science )\\
+SDS 6210: Health Informatics \quad January 2026 \quad
+\thepage\ / \pageref{LastPage}
+}
+
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% =================================================
+% SECTION FORMATTING (NO NUMBERING)
+% =================================================
+\titleformat{\section}{\bfseries}{}{0pt}{}
+\titleformat{\subsection}{\bfseries}{}{0pt}{}
+
+% =================================================
+% DOCUMENT START
+% =================================================
+\begin{document}
+
+% =================================================
+% TITLE PAGE
+% =================================================
+\thispagestyle{fancy}
+
+\vspace*{2cm}
+
+\begin{center}
+\textbf{SDS 6210: Health Informatics}\\[1cm]
+
+\textbf{Group 2 Health Informatics Assignment}\\[2cm]
+
+Brian Oloo\\
+Joseph Marindi\\
+Ian Njoroge\\[2cm]
+
+University of Nairobi\\
+Master of Science in Public Health Data Science\\[1cm]
+
+January 2026\\[2cm]
+
+\includegraphics[width=0.25\textwidth]{uon_logo.png}
+\end{center}
+
+\newpage
+
+% =================================================
+% Q1
+% =================================================
+\section*{Q1.) Discuss on the components of Building Your Public Health Information System hence describe the steps of Creating a Public Health Information System.}
+
+\textbf{Data Sources}  
+These include hospitals, laboratories, community health workers, and civil registration systems.  
+Example: Health facility morbidity reports.
+
+\textbf{Data Collection Tools}  
+Digital tools used to capture health data efficiently.  
+Example: DHIS2, Open Data Kit (ODK).
+
+\textbf{Data Storage and Infrastructure}  
+Databases and servers used to securely store health data.  
+Example: National health data warehouses.
+
+\textbf{Data Analysis and Reporting}  
+Transforming raw data into useful information for decision-making.  
+Example: Disease surveillance dashboards.
+
+\newpage
+
+\subsection*{b. Steps in Creating a Public Health Information System}
+
+\begin{enumerate}[label=\arabic*]
+\item Needs Assessment – Identify public health data gaps.
+\item Stakeholder Engagement – Involve ministries, clinicians, and partners.
+\item System Design and Standards – Define architecture and data standards.
+\item Development and Testing – Build and pilot the system.
+\item Deployment and Evaluation – Roll out nationally and monitor performance.
+\end{enumerate}
+
+\newpage
+
+% =================================================
+% Q2
+% =================================================
+\section*{Q2.) Define the term censoring as used in health data analysis indicating also the reasons for censoring hence explain the different types of censoring including mathematical formulas where appropriate.}
+
+Censoring occurs when the exact time to an event (e.g., death, recovery) is not observed.
+
+Common in survival analysis and longitudinal health studies.
+
+\subsection*{b. Reasons for censoring include:}
+
+\begin{itemize}
+\item Study ends before event occurs
+\item Loss to follow-up
+\item Withdrawal from study
+\end{itemize}
+
+\newpage
+
+\subsection*{c. Types of Censoring}
+
+\textbf{Right Censoring}  
+Event occurs after the observation period.
+\[
+Y_i = \min(T_i, C_i)
+\]
+
+\textbf{Left Censoring}  
+Event occurred before observation began.
+\[
+T_i < L_i
+\]
+
+\textbf{Interval Censoring}  
+Event occurs within a known time interval.
+\[
+L_i < T_i < R_i
+\]
+
+\newpage
+
+% =================================================
+% Q3
+% =================================================
+\section*{Q3.) Discuss different approaches of health informatics hence describe different disciplines in health informatics.}
+
+\textbf{Clinical Informatics}  
+Supports patient care and clinical decision-making.  
+Example: Clinical decision support systems.
+
+\textbf{Public Health Informatics}  
+Focuses on population-level health data.  
+Example: Disease surveillance systems.
+
+\textbf{Consumer Health Informatics}  
+Empowers patients to manage their health.  
+Example: Mobile health applications.
+
+\textbf{Translational Informatics}  
+Bridges research findings into clinical practice.
+
+\newpage
+
+\subsection*{b. Disciplines in Health Informatics}
+
+Medical Informatics – Physician-focused systems  
+
+Nursing Informatics – Nursing workflows and care planning  
+
+Laboratory Informatics – Laboratory information systems  
+
+Bioinformatics – Genomic and molecular data analysis  
+
+\newpage
+
+% =================================================
+% Q4
+% =================================================
+\section*{Q4.) Discuss different types of electronic health records with specific examples in each case}
+
+Electronic Medical Records (EMRs)  
+Digital records within a single health facility.  
+Example: Hospital patient management system.
+
+Electronic Health Records (EHRs)  
+Longitudinal records across multiple facilities.  
+Example: National EHR systems.
+
+Personal Health Records (PHRs)  
+Controlled and managed by patients.  
+Example: Mobile patient portals.
+
+\newpage
+
+\subsection*{b. Examples of EHR Systems}
+
+EMRs: Facility-based hospital systems  
+
+EHRs: Integrated national health systems  
+
+PHRs: Mobile and web-based patient platforms  
+
+Cloud-based EHRs: Multi-hospital networks  
+
+\newpage
+
+% =================================================
+% CONCLUSION
+% =================================================
+\section*{Conclusion}
+
+Public Health Information Systems enable data-driven decision-making  
+
+Censoring is essential in survival and health data analysis  
+
+Health informatics integrates technology, people, and processes  
+
+Electronic Health Records improve quality and continuity of care  
+
+Strong governance and standards ensure system success  
+
+\bigskip
+\textbf{Thank You}
+
+\end{document}
